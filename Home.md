@@ -1,1 +1,1 @@
-Welcome to the XDbot2 wiki!
+欢迎来到 XDbot2 Wiki!
